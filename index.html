@@ -1,235 +1,61 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Other Way Up | It never fits the first time</title>
+<meta name="description" content="A computer parts shop page where a plug tries three times to go into a sleepy speaker as you scroll.">
+<link rel="icon" href="img/usb.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Other Way Up</a>
+  <nav aria-label="Main"><a href="#make">Plug</a><a href="#menu">Parts</a><a href="#about">Building</a><a href="#find">Help</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>It never fits</i></span> <span><i>the first time</i></span></h1>
+  <div class="big"><img src="img/usb.webp" alt="A short cable with a big red and black plug" width="502" height="536"></div><div class="bit k1" style="--d:-26px;--f:60vh"><img src="img/fan.webp" alt="A red computer fan" width="509" height="532"></div>
+  <div class="say"><p>Six parts for your computer. Try it, turn it, try it again, and then it works.</p><a class="btn" href="#menu">See the parts</a></div>
+</div></section>
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><ellipse cx="452" cy="536" rx="150" ry="16" fill="#e5b30f"/><g id="plg"><path d="M-460 60C-360 60-330 0-230 0H-150" fill="none" stroke="#17171c" stroke-width="26" stroke-linecap="round"/><g id="flp"><rect x="-160" y="-58" width="150" height="116" rx="20" fill="#ff3b2f"/><rect x="-160" y="-58" width="150" height="42" rx="20" fill="#ff6a5e"/><rect x="-12" y="-40" width="92" height="80" rx="5" fill="#c9d2da"/><g id="fa"><rect x="22" y="-26" width="20" height="18" fill="#5c6670"/><rect x="22" y="8" width="20" height="18" fill="#5c6670"/><g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M-122 0H-52M-66-12L-50 0L-66 12"/></g></g><g id="fb"><path d="M-12 0H80" stroke="#8f9aa5" stroke-width="5"/><g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M-98-14L-70 14M-70-14L-98 14"/></g></g></g></g>
+<g id="spk"><rect x="312" y="130" width="280" height="400" rx="44" fill="#2a2a33"/><rect x="330" y="148" width="244" height="364" rx="32" fill="#17171c"/><rect x="306" y="272" width="26" height="96" rx="6" fill="#59616b"/><g id="eyo"><circle cx="396" cy="238" r="34" fill="#fff"/><circle cx="508" cy="238" r="34" fill="#fff"/><circle cx="396" cy="238" r="16" fill="#17171c" id="p1"/><circle cx="508" cy="238" r="16" fill="#17171c" id="p2"/></g><g id="eyc" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"><path d="M364 240Q396 262 428 240M476 240Q508 262 540 240"/></g><g id="con"><circle cx="452" cy="396" r="86" fill="#ff3b2f"/><circle cx="452" cy="396" r="60" fill="#c3221a"/><circle cx="452" cy="396" r="26" fill="#ff8a80"/></g><circle id="led" cx="452" cy="176" r="8"/></g>
+<g id="not" fill="none" stroke="#17171c" stroke-width="10" stroke-linecap="round"><path d="M566 92Q588 62 574 30M452 84V36M338 92Q316 62 330 30"/></g><g id="zz" fill="#17171c"><text x="556" y="104" font-size="40">z</text><text x="578" y="66" font-size="28">z</text></g><g id="bub"><rect x="60" y="62" width="196" height="92" rx="24" fill="#fff"/><path d="M196 148L230 186L226 146Z" fill="#fff"/><text x="158" y="126" text-anchor="middle" font-size="50" fill="#17171c" id="bt">No</text></g></svg></div>
+  <div><h2>Two sides, three tries</h2><ol id="steps">
+    <li><h3>This way</h3><p>You looked. You were sure.</p></li>
+    <li><h3>The other way</h3><p>Still no. There is no third side.</p></li>
+    <li><h3>The first way again</h3><p>Do not ask how. Nobody knows how.</p></li>
+    <li><h3>Click</h3><p>Good morning, speaker.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <title>Responsive product card with popup - Bedimcode</title>
-   </head>
-   <body>
-      <section class="container">
-         <h2 class="container__title">Select Your Product</h2>
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Six things with holes in</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-         <div class="card__container">
-            <article>
-               <!-- CARD PRODUCT -->
-               <div class="card__product">
-                  <img src="assets/img/card-img-1.png" alt="image" class="card__img">
-   
-                  <div>
-                     <h3 class="card__name">Monitor</h3>
-                     <span class="card__price">$299</span>
-                  </div>
-               </div>
-
-               <!-- POPUP MODAL -->
-               <div class="modal">
-                  <div class="modal__card">
-                     <i class="ri-close-large-line modal__close"></i>
-
-                     <img src="assets/img/card-img-1.png" alt="image" class="modal__img">
-
-                     <div>
-                        <h3 class="modal__name">Monitor</h3>
-                        <p class="modal__info">
-                           Computer product in the best brand 
-                           and of good quality at a good price.
-                        </p>
-                        <span class="modal__price">$299</span>
-                     </div>
-
-                     <div class="modal__buttons">
-                        <button class="modal__button modal__button-ghost">Buy Now</button>
-                        <button class="modal__button">Add to Cart</button>
-                     </div>
-                  </div>
-               </div>
-            </article>
-
-            <article>
-               <!-- CARD PRODUCT -->
-               <div class="card__product">
-                  <img src="assets/img/card-img-2.png" alt="image" class="card__img">
-   
-                  <div>
-                     <h3 class="card__name">Speakers</h3>
-                     <span class="card__price">$119</span>
-                  </div>
-               </div>
-
-               <!-- POPUP MODAL -->
-               <div class="modal">
-                  <div class="modal__card">
-                     <i class="ri-close-large-line modal__close"></i>
-
-                     <img src="assets/img/card-img-2.png" alt="image" class="modal__img">
-
-                     <div>
-                        <h3 class="modal__name">Speakers</h3>
-                        <p class="modal__info">
-                           Computer product in the best brand 
-                           and of good quality at a good price.
-                        </p>
-                        <span class="modal__price">$119</span>
-                     </div>
-
-                     <div class="modal__buttons">
-                        <button class="modal__button modal__button-ghost">Buy Now</button>
-                        <button class="modal__button">Add to Cart</button>
-                     </div>
-                  </div>
-               </div>
-            </article>
-
-            <article>
-               <!-- CARD PRODUCT -->
-                <div class="card__product">
-                   <img src="assets/img/card-img-3.png" alt="image" class="card__img">
-    
-                   <div>
-                      <h3 class="card__name">Cooling Fan</h3>
-                      <span class="card__price">$59</span>
-                   </div>
-                </div>
-
-               <!-- POPUP MODAL -->
-               <div class="modal">
-                  <div class="modal__card">
-                     <i class="ri-close-large-line modal__close"></i>
-
-                     <img src="assets/img/card-img-3.png" alt="image" class="modal__img">
-
-                     <div>
-                        <h3 class="modal__name">Cooling Fan</h3>
-                        <p class="modal__info">
-                           Computer product in the best brand 
-                           and of good quality at a good price.
-                        </p>
-                        <span class="modal__price">$59</span>
-                     </div>
-
-                     <div class="modal__buttons">
-                        <button class="modal__button modal__button-ghost">Buy Now</button>
-                        <button class="modal__button">Add to Cart</button>
-                     </div>
-                  </div>
-               </div>
-            </article>
-
-            <article>
-               <!-- CARD PRODUCT -->
-                <div class="card__product">
-                   <img src="assets/img/card-img-4.png" alt="image" class="card__img">
-    
-                   <div>
-                      <h3 class="card__name">Keyboard</h3>
-                      <span class="card__price">$39</span>
-                   </div>
-                </div>
-
-               <!-- POPUP MODAL -->
-               <div class="modal">
-                  <div class="modal__card">
-                     <i class="ri-close-large-line modal__close"></i>
-
-                     <img src="assets/img/card-img-4.png" alt="image" class="modal__img">
-
-                     <div>
-                        <h3 class="modal__name">Keyboard</h3>
-                        <p class="modal__info">
-                           Computer product in the best brand 
-                           and of good quality at a good price.
-                        </p>
-                        <span class="modal__price">$39</span>
-                     </div>
-
-                     <div class="modal__buttons">
-                        <button class="modal__button modal__button-ghost">Buy Now</button>
-                        <button class="modal__button">Add to Cart</button>
-                     </div>
-                  </div>
-               </div>
-            </article>
-
-            <article>
-               <!-- CARD PRODUCT -->
-                <div class="card__product">
-                   <img src="assets/img/card-img-5.png" alt="image" class="card__img">
-    
-                   <div>
-                      <h3 class="card__name">GPU Graphics</h3>
-                      <span class="card__price">$799</span>
-                   </div>
-                </div>
-
-               <!-- POPUP MODAL -->
-               <div class="modal">
-                  <div class="modal__card">
-                     <i class="ri-close-large-line modal__close"></i>
-
-                     <img src="assets/img/card-img-5.png" alt="image" class="modal__img">
-
-                     <div>
-                        <h3 class="modal__name">GPU Graphics</h3>
-                        <p class="modal__info">
-                           Computer product in the best brand 
-                           and of good quality at a good price.
-                        </p>
-                        <span class="modal__price">$799</span>
-                     </div>
-
-                     <div class="modal__buttons">
-                        <button class="modal__button modal__button-ghost">Buy Now</button>
-                        <button class="modal__button">Add to Cart</button>
-                     </div>
-                  </div>
-               </div>
-            </article>
-
-            <article>
-               <!-- CARD PRODUCT -->
-                <div class="card__product">
-                   <img src="assets/img/card-img-6.png" alt="image" class="card__img">
-    
-                   <div>
-                      <h3 class="card__name">Connection USB</h3>
-                      <span class="card__price">$19</span>
-                   </div>
-                </div>
-
-               <!-- POPUP MODAL -->
-               <div class="modal">
-                  <div class="modal__card">
-                     <i class="ri-close-large-line modal__close"></i>
-
-                     <img src="assets/img/card-img-6.png" alt="image" class="modal__img">
-
-                     <div>
-                        <h3 class="modal__name">Connection USB</h3>
-                        <p class="modal__info">
-                           Computer product in the best brand 
-                           and of good quality at a good price.
-                        </p>
-                        <span class="modal__price">$19</span>
-                     </div>
-
-                     <div class="modal__buttons">
-                        <button class="modal__button modal__button-ghost">Buy Now</button>
-                        <button class="modal__button">Add to Cart</button>
-                     </div>
-                  </div>
-               </div>
-            </article>
-         </div>
-      </section>
-      
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Build it on the floor</h2><p class="rise">Sit down, open the box, touch something metal, and put the small bag of screws where you can see it. Now it is gone. We send a second bag.</p><p class="rise">Every part has a number. Every number is in the little book. The little book is under the box.</p></div>
+  <div class="pic2 rise"><img src="img/card.webp" alt="A graphics card with two red fans" width="513" height="444" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/screen.webp" alt="A thick red and black computer screen" width="381" height="517" loading="lazy"></div>
+  <div><h2 class="rise">It does not turn on</h2><p class="rise">Is it plugged in? Is the wall switched on? Is there a button on the back? There is always a button on the back.</p><p class="rise"><a class="btn" href="#menu">Choose a part</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(31vw,496px)"><span style="--i:0">C</span><span style="--i:1">l</span><span style="--i:2">i</span><span style="--i:3">c</span><span style="--i:4">k</span><span style="--i:5">!</span></p><div class="wrap foot"><p>Now where does the other end go?</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
